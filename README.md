@@ -45,3 +45,7 @@ Adapted, with permission, from the *Emergy Diagramming Tool* (v6, December 2026)
 Houses and the Ellis House example follow W. W. Braham, *Architecture and Systems Ecology* (Routledge, 2016).
 
 Changes from v6: renamed; draws whole houses only; adds Free placement and reshaping of boundaries.
+
+## License
+
+MIT. Copyright (c) 2026-2027 Qinming Hou and William W. Braham. See [LICENSE](LICENSE).
